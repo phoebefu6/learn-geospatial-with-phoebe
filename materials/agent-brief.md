@@ -62,7 +62,7 @@ paragraph, or drop a component to fit.
   says "real Singapore open data" with the licence line (see Voice and honesty).
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism. No Chinese terms.
+- Describe chance in plain words; say the mechanism. No Chinese terms.
 - Never a cross mark glyph (✗, ×, ❌) anywhere, including figures: label a wrong way in words and use
   the universal reds only for that panel.
 - **No vendor, product or GIS brand names as recommendations**: say "a desktop GIS", "a web-map
